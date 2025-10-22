@@ -1,0 +1,39 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# macOS files
+.DS_Store
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Audio output
+pdf-audio.mp3
+
+# Logs
+*.log
+
+# IDE settings
+.vscode/
+.idea/
+
+# Python build artifacts
+build/
+dist/
+*.egg-info/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Tika cache folder (if any)
+tika-server.log
+tika/
+
+# System files
+Thumbs.db
